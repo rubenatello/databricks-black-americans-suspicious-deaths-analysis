@@ -11,14 +11,23 @@ This repository contains a comprehensive data-driven analysis examining **27 ver
 - 2026 projected to be highest year on record (11.16 cases annualized from partial-year data)
 - Clear upward trajectory in case frequency
 
+![Temporal Trends](images/temporal_trends.png)
+*Annual case frequency showing dramatic surge in recent years*
+
 ### 🔍 Investigation Quality Concerns
 - **One-third of families/attorneys dispute official suicide findings**
 - **Nearly half of cases receive NO external federal oversight**
 - Significant concerns about investigation independence and transparency
 
+![Investigation Oversight](images/investigation_oversight.png)
+*Analysis of family disputes and federal review status*
+
 ### 📊 Geographic Patterns
 - Strong regional concentrations identified
 - State-level clustering reveals concerning patterns
+
+![Geographic Distribution](images/geographic_timeline.png)
+*Geographic distribution and investigation timeline analysis*
 
 ## Data Sources
 
@@ -46,12 +55,31 @@ This analysis employs:
 
 ## Visualizations
 
-The notebook generates multiple visualizations including:
-- Annual case frequency trends with projections
-- Geographic heat maps and state distributions
-- Investigation oversight breakdown
-- Family dispute analysis
-- Timeline visualizations
+The analysis includes comprehensive visualizations that reveal the concerning patterns:
+
+### Temporal Analysis
+![Temporal Trends](images/temporal_trends.png)
+*Four-panel temporal analysis showing annual case frequency, cumulative cases, period comparison, and recent surge (2024-2026)*
+
+### Geographic Distribution
+![Geographic & Timeline Analysis](images/geographic_timeline.png)
+*Geographic distribution by state and region, location context breakdown, and investigation timeline metrics*
+
+### Investigation Quality & Oversight
+![Investigation Oversight](images/investigation_oversight.png)
+*Family dispute rates and federal/external review status - revealing significant accountability gaps*
+
+![Investigation Status](images/investigation_status_categorized.png)
+*Categorized investigation status breakdown and temporal progression*
+
+### Contextual Environment
+![Contextual Variables](images/contextual_variables.png)
+*White nationalist activity surge and federal civil rights enforcement decline correlating with case frequency increases*
+
+### Additional Analysis
+- Investigation evidence availability assessment
+- Detailed case-by-case reference tables
+- Statistical validation of patterns
 
 ## Running the Analysis
 
